@@ -2,7 +2,11 @@
 
 Independent design studio site. Hand‑rolled, single‑file HTML. No framework, no build step.
 
-**Live:** open `index.html` in any browser.
+![Momentum studio site hero](docs/screenshot.jpg)
+
+**Run it:** open `index.html` in any browser.
+
+> This is the original single-file version. The current studio site is [temujinkz/newmomentum](https://github.com/temujinkz/newmomentum) (Next.js).
 
 ## Design
 
